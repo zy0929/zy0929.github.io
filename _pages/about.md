@@ -167,5 +167,5 @@ Yixuan Liu<sup>#</sup>, **Zhiyuan Ma<sup>#</sup>**, Likai Tang, Runmin Gan, Xinc
 - IEEE Transactions on Neural Systems and Rehabilitation Engineering
 
 ## Conference Reviewer
-- CogSci
-- ACM MMAsia
+- CogSci 2026/2027
+- ACM MMAsia 2026
