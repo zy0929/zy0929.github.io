@@ -24,6 +24,7 @@ I received my bachelor's degree in Computer Science and Technology from the Coll
 My research interests include AI for neuroscience, EEG decoding, and deep learning.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Our paper "Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision" is accepted by **AAAI**! 
 - *2026.11*: &nbsp;🎉 Our project wins a **Silver Award** in the **China International College Students’ Innovation Competition (Beijing Division)**! 
 - *2026.10*: &nbsp;🎉 Our project is awarded **RMB 200,000** under the **Tsinghua IDG/McGovern “Brain+X” Seed Grant Doctoral and Postdoctoral Program**! 
 - *2026.10*: &nbsp;🎉 Our paper "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection" is accepted by **ACM MMAsia**! 
@@ -68,14 +69,14 @@ Kun Jia, Zhenyu Cao, Hanlin Yu, Zeyuan Li, Yixuan Liu, Zhongye Xia, Sen Song<sup
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/BridgeMIL.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2026</div><img src='images/BridgeMIL.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision](https://arxiv.org/abs/2607.27274)
 
 **Zhiyuan Ma<sup>#</sup>**, Zeyuan Li<sup>#</sup>, Zhiyi Lu<sup>#</sup>, Jiacheng Hao, Youlang Du, Zhen Jiang, Xinche Zhang, Yuhao Sun, Xinke Shen<sup>†</sup>, Sen Song<sup>†</sup>
 
-[![Paper](https://img.shields.io/badge/arXiv-2607.27274-red)](https://arxiv.org/abs/2607.27274)
+[![Paper](https://img.shields.io/badge/arXiv-2607.27274-red)](https://arxiv.org/abs/2607.27274) ![CCF A](https://img.shields.io/badge/CCF%20B-4869A4)
 
 - We highlight a **fundamental supervision mismatch** in EEG disease diagnosis: **disease labels belong to subjects, not individual EEG windows**.
 - We propose **BridgeMIL**, which decouples instance representation learning from subject-level supervision.
