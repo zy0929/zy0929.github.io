@@ -76,7 +76,9 @@ Kun Jia, Zhenyu Cao, Hanlin Yu, Zeyuan Li, Yixuan Liu, Zhongye Xia, Sen Song<sup
 
 **Zhiyuan Ma<sup>#</sup>**, Zeyuan Li<sup>#</sup>, Zhiyi Lu<sup>#</sup>, Jiacheng Hao, Youlang Du, Zhen Jiang, Xinche Zhang, Yuhao Sun, Xinke Shen<sup>†</sup>, Sen Song<sup>†</sup>
 
-[![Paper](https://img.shields.io/badge/arXiv-2607.27274-red)](https://arxiv.org/abs/2607.27274) ![CCF A](https://img.shields.io/badge/CCF%20A-4869A4)
+[![Paper](https://img.shields.io/badge/arXiv-2607.27274-red)](https://arxiv.org/abs/2607.27274) 
+[![GitHub Repo stars](https://img.shields.io/github/stars/Lucien57/BridgeMIL)](https://github.com/Lucien57/BridgeMIL/)
+![CCF A](https://img.shields.io/badge/CCF%20A-4869A4)
 
 - We highlight a **fundamental supervision mismatch** in EEG disease diagnosis: **disease labels belong to subjects, not individual EEG windows**.
 - We propose **BridgeMIL**, which decouples instance representation learning from subject-level supervision.
