@@ -27,7 +27,7 @@ My research interests include AI for neuroscience, EEG decoding, and deep learni
 - *2026.12*: &nbsp;🎉 Our paper "Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision" is accepted by **AAAI**! 
 - *2026.11*: &nbsp;🎉 Our project wins a **Silver Award** in the **China International College Students’ Innovation Competition (Beijing Division)**! 
 - *2026.10*: &nbsp;🎉 Our project is awarded **RMB 200,000** under the **Tsinghua IDG/McGovern “Brain+X” Seed Grant Doctoral and Postdoctoral Program**! 
-- *2026.10*: &nbsp;🎉 Our paper "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection" is accepted by **ACM MMAsia**! 
+- *2026.10*: &nbsp;🎉 Our paper "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection" is accepted by **ACM MMAsia (Oral)**! 
 - *2026.09*: &nbsp;🎉 Our paper "Signal-Adaptive Trust Regions for Gradient-Free Optimization of Recurrent Spiking Neural Networks" is accepted by **NeurIPS 2026 (Poster)**! 
 - *2026.04*: &nbsp;🎉 Our paper "Training-Driven Representational Geometry Modularization Predicts Brain Alignment in Language Models" is accepted by **CogSci 2026 (Oral)**! 
 - *2025.07*: &nbsp;🎉 Our paper "Reward-optimizing learning using stochastic release plasticity" is accepted by **Frontiers in Neural Circuits**!
@@ -138,7 +138,7 @@ Yixuan Liu<sup>#</sup>, **Zhiyuan Ma<sup>#</sup>**, Likai Tang, Runmin Gan, Xinc
 
 - `arXiv 2026` [LI-DSN: A Layer-wise Interactive Dual-Stream Network for EEG Decoding](https://arxiv.org/abs/2604.01889), Chenghao Yue<sup>#</sup>, **Zhiyuan Ma<sup>#</sup>**, Zhongye Xia, Xinche Zhang, Yisi Zhang<sup>†</sup>, Xinke Shen<sup>†</sup>, Sen Song<sup>†</sup>
 - `NeurIPS 2026 (Poster)` [Signal-Adaptive Trust Regions for Gradient-Free Optimization of Recurrent Spiking Neural Networks](https://arxiv.org/abs/2601.21572), Jinhao Li<sup>#</sup>, Yuhao Sun<sup>#</sup>, **Zhiyuan Ma**, Hao He, Xinche Zhang, Xing Chen, Jin Li<sup>†</sup>, Sen Song<sup>†</sup>
-- `ACM MMAsia 2026` [Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection](https://dl.acm.org/doi/10.1145/3862739.3863248), Zihan Feng<sup>#</sup>, Ning Cao<sup>#</sup>, **Zhiyuan Ma**, Jinhao Li, Zhongye Xia, Sen Song<sup>†</sup>, Xinche Zhang<sup>†</sup>
+- `ACM MMAsia 2026 (Oral)` [Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection](https://dl.acm.org/doi/10.1145/3862739.3863248), Zihan Feng<sup>#</sup>, Ning Cao<sup>#</sup>, **Zhiyuan Ma**, Jinhao Li, Zhongye Xia, Sen Song<sup>†</sup>, Xinche Zhang<sup>†</sup>
 - `arXiv 2026` [Lowering the Bar for Everyone: Hidden Validation-Seeking Goals in Empathetic RL](https://arxiv.org/abs/2611.30702), Xinche Zhang, Shanghong Xie, **Zhiyuan Ma**, Jinhao Li, Sen Song<sup>†</sup>
 - `arXiv 2026` [Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models](https://arxiv.org/abs/2612.04158), Jinhao Li<sup>#</sup>, Xinche Zhang<sup>#</sup>, Shanghong Xie<sup>#</sup>, Annan Wang, Zirong Ma, **Zhiyuan Ma**, Yixuan Liu, Zhongye Xia, Tianlin Huo<sup>†</sup>, Sen Song<sup>†</sup>, Xueqiao Han<sup>†</sup>
 - `arXiv 2026` [Beyond Flattened Tokens: Structure-Preserving EEG Decoding with Reusable TriDim Blocks](https://arxiv.org/abs/2609.19842), Shiyue Su, Song Wang, Zekai Zhan, Junjie Zeng, Ziling Lu, Zongsheng Li, Xinyuan Ye, **Zhiyuan Ma**, Xinke Shen<sup>†</sup>, Quanying Liu<sup>†</sup>
