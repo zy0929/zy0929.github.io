@@ -24,6 +24,7 @@ I received my bachelor's degree in Computer Science and Technology from the Coll
 My research interests include AI for neuroscience, EEG decoding, and deep learning.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 Our paper "Do fMRI Encoding Models Preserve Cross-Subject Transfer? Diagnosing and Reducing the Brain-Model Transfer Gap" is accepted by **ICLR**! 
 - *2026.12*: &nbsp;🎉 Our paper "Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision" is accepted by **AAAI**! 
 - *2026.11*: &nbsp;🎉 Our project wins a **Silver Award** in the **China International College Students’ Innovation Competition (Beijing Division)**! 
 - *2026.10*: &nbsp;🎉 Our project is awarded **RMB 200,000** under the **Tsinghua IDG/McGovern “Brain+X” Seed Grant Doctoral and Postdoctoral Program**! 
