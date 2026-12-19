@@ -37,6 +37,23 @@ My research interests include AI for neuroscience, EEG decoding, and deep learni
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/PSS.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Do fMRI Encoding Models Preserve Cross-Subject Transfer? Diagnosing and Reducing the Brain-Model Transfer Gap](https://openreview.net/forum?id=RX2UGTRAKz)
+
+Yixuan Liu<sup>#</sup>, **Zhiyuan Ma<sup>#</sup>**, Jinhao Li, Zhongye Xia, Yuhao Sun<sup>†</sup>, Sen Song<sup>†</sup>
+
+[![OpenReview](https://img.shields.io/badge/OpenReview-Paper-blue)](https://openreview.net/forum?id=RX2UGTRAKz)
+![CCF A](https://img.shields.io/badge/CCF%20A-4869A4)
+
+- We introduce **brain-referenced transfer evaluation**, revealing that predicted fMRI responses do not fully preserve the cross-subject transfer capability of measured brain responses.
+- We uncover **transfer-relevant population structure** missing from model predictions, which concentrate variance in fewer principal components.
+- We propose **Population Subspace Supervision (PSS)** to preserve this structure, closing **39.5%** of the transfer gap and improving results across **12/12 NSD** and **11/12 BOLD5000** configurations.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/Wireless acquisition core.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
