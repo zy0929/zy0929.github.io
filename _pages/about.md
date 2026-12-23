@@ -25,7 +25,7 @@ My research interests include AI for neuroscience, EEG decoding, and deep learni
 
 # 🔥 News
 - *2026.12*: &nbsp;🎉 Our paper "Do fMRI Encoding Models Preserve Cross-Subject Transfer? Diagnosing and Reducing the Brain-Model Transfer Gap" is accepted by **ICLR**! 
-- *2026.12*: &nbsp;🎉 Our paper "Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision" is accepted by **AAAI**! 
+- *2026.12*: &nbsp;🎉 Our paper "Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision" is accepted by **AAAI 2027 (Poster)**! 
 - *2026.11*: &nbsp;🎉 Our project wins a **Silver Award** in the **China International College Students’ Innovation Competition (Beijing Division)**! 
 - *2026.10*: &nbsp;🎉 Our project is awarded **RMB 200,000** under the **Tsinghua IDG/McGovern “Brain+X” Seed Grant Doctoral and Postdoctoral Program**! 
 - *2026.10*: &nbsp;🎉 Our paper "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection" is accepted by **ACM MMAsia (Oral)**! 
@@ -87,7 +87,7 @@ Kun Jia, Zhenyu Cao, Hanlin Yu, Zeyuan Li, Yixuan Liu, Zhongye Xia, Sen Song<sup
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/BridgeMIL.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027 (Poster)</div><img src='images/BridgeMIL.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision](https://arxiv.org/abs/2607.27274)
