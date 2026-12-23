@@ -28,7 +28,7 @@ My research interests include AI for neuroscience, EEG decoding, and deep learni
 - *2026.12*: &nbsp;🎉 Our paper "Rethinking EEG-Based Disease Diagnosis: Decoupling Instance Representation Learning from Subject-Level Supervision" is accepted by **AAAI 2027 (Poster)**! 
 - *2026.11*: &nbsp;🎉 Our project wins a **Silver Award** in the **China International College Students’ Innovation Competition (Beijing Division)**! 
 - *2026.10*: &nbsp;🎉 Our project is awarded **RMB 200,000** under the **Tsinghua IDG/McGovern “Brain+X” Seed Grant Doctoral and Postdoctoral Program**! 
-- *2026.10*: &nbsp;🎉 Our paper "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection" is accepted by **ACM MMAsia (Oral)**! 
+- *2026.10*: &nbsp;🎉 Our paper "Beyond Isolated Peaks: Point-Aligned RD/RA Context for mmWave Fall Detection" is accepted by **ACM MMAsia 2026 (Oral)**! 
 - *2026.09*: &nbsp;🎉 Our paper "Signal-Adaptive Trust Regions for Gradient-Free Optimization of Recurrent Spiking Neural Networks" is accepted by **NeurIPS 2026 (Poster)**! 
 - *2026.04*: &nbsp;🎉 Our paper "Training-Driven Representational Geometry Modularization Predicts Brain Alignment in Language Models" is accepted by **CogSci 2026 (Oral)**! 
 - *2025.07*: &nbsp;🎉 Our paper "Reward-optimizing learning using stochastic release plasticity" is accepted by **Frontiers in Neural Circuits**!
