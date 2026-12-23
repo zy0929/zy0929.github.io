@@ -138,7 +138,7 @@ Jinhao Li<sup>#</sup>, **Zhiyuan Ma<sup>#</sup>**, Xueqiao Han<sup>#</sup>, Zhon
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CogSci 2026 Oral</div><img src='images/CogSci-2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CogSci 2026 (Oral)</div><img src='images/CogSci-2026.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Training-Driven Representational Geometry Modularization Predicts Brain Alignment in Language Models](https://escholarship.org/uc/item/6c19n50h)
